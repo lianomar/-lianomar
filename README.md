@@ -72,8 +72,8 @@ Bachelor of Applied Computing — Cybersecurity Track
 
 📫 Connect With Me
 
-💼 LinkedIn
-📧 Email: lianomar354@hmail.com
+* 💼 LinkedIn 
+* 📧 Email:  lianomar354@hmail.com
 
 ⸻
 
