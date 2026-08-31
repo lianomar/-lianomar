@@ -72,7 +72,7 @@ Bachelor of Applied Computing — Cybersecurity Track
 
 📫 Connect With Me
 
-* LinkedIn
+* 💼 LinkedIn: https://www.linkedin.com/in/lian-alomar-36b855377/
 * 📧 Email:  lianomar354@hmail.com
 
 ⸻
